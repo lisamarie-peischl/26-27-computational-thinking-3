@@ -1,12 +1,103 @@
+
 [
-  { "name": "Gmünd", "lat": 48.8, "lon": 9.79, "population": 63735 },
-  { "name": "New York", "lat": 40.71, "lon": -74.01, "population": 8804190 },
-  { "name": "Oslo", "lat": 59.91, "lon": 10.75, "population": 728714 },
-  { "name": "Rom", "lat": 41.89, "lon": 12.48, "population": 2745062 },
-  { "name": "Rio de Janeiro", "lat": -22.91, "lon": -43.20, "population": 6730729 },
-  { "name": "Sydney", "lat": -33.87, "lon": 151.21, "population": 5450496 },
-  { "name": "Tokio", "lat": 35.68, "lon": 139.76, "population": 9640742 },
-  { "name": "Kapstadt", "lat": -33.93, "lon": 18.42, "population": 4772846 },
-  { "name": "Kairo", "lat": 30.04, "lon": 31.24, "population": 10500000},
-  { "name": "Los Angeles", "lat": 34.05, "lon": -118.24, "population": 3863148}
+  {
+    "id": 1,
+    "name": "Svínafellsjökull",
+    "lat": 64.02060,
+    "lon": -16.82325,
+    "film": "Interstellar",
+    "genre": "Science-Fiction",
+    "beschreibung": "Eisplanet von Dr. Mann",
+    "farbe": "#537DB8"
+  },
+  {
+    "id": 2,
+    "name": "Skopelos – Agios Ioannis",
+    "lat": 39.174852,
+    "lon": 23.651502,
+    "film": "Mamma Mia!",
+    "genre": "Musical",
+    "beschreibung": "Hochzeitskapelle auf dem Felsen",
+    "farbe": "#C65B91"
+  },
+  {
+    "id": 3,
+    "name": "Hobbiton",
+    "lat": -37.85780,
+    "lon": 175.68099,
+    "film": "Der Herr der Ringe",
+    "genre": "Fantasy & Abenteuer",
+    "beschreibung": "Auenland mit den Hobbithöhlen",
+    "farbe": "#689F38"
+  },
+  {
+    "id": 4,
+    "name": "Manawaiopuna Falls",
+    "lat": 21.98835,
+    "lon": -159.52556,
+    "film": "Jurassic Park",
+    "genre": "Science-Fiction",
+    "beschreibung": "Wasserfall bei der Hubschrauberankunft",
+    "farbe": "#537DB8"
+  },
+  {
+    "id": 5,
+    "name": "Petra – Al-Khazneh",
+    "lat": 30.32208,
+    "lon": 35.45153,
+    "film": "Indiana Jones und der letzte Kreuzzug",
+    "genre": "Fantasy & Abenteuer",
+    "beschreibung": "Tempel des Heiligen Grals",
+    "farbe": "#689F38"
+  },
+  {
+    "id": 6,
+    "name": "Shibuya Crossing",
+    "lat": 35.659495,
+    "lon": 139.700498,
+    "film": "Lost in Translation",
+    "genre": "Drama",
+    "beschreibung": "Charlotte überquert die Straßenkreuzung",
+    "farbe": "#B49A50"
+  },
+  {
+    "id": 7,
+    "name": "Lars-Farm – Chott el Djerid",
+    "lat": 33.84278,
+    "lon": 7.77892,
+    "film": "Star Wars: Eine neue Hoffnung",
+    "genre": "Science-Fiction",
+    "beschreibung": "Luke Skywalkers Zuhause auf Tatooine",
+    "farbe": "#537DB8"
+  },
+  {
+    "id": 8,
+    "name": "Lençóis Maranhenses",
+    "lat": -2.4859,
+    "lon": -43.1284,
+    "film": "Avengers: Infinity War",
+    "genre": "Action & Thriller",
+    "beschreibung": "Landschaft des Planeten Vormir",
+    "farbe": "#7963AC"
+  },
+  {
+    "id": 9,
+    "name": "Fortress Mountain",
+    "lat": 50.82780,
+    "lon": -115.20200,
+    "film": "Inception",
+    "genre": "Action & Thriller",
+    "beschreibung": "Schneefestung der dritten Traumebene",
+    "farbe": "#7963AC"
+  },
+  {
+    "id": 10,
+    "name": "Salar de Uyuni",
+    "lat": -20.3333,
+    "lon": -67.7000,
+    "film": "Star Wars: Die letzten Jedi",
+    "genre": "Science-Fiction",
+    "beschreibung": "Salzplanet Crait mit Schlachtszene",
+    "farbe": "#537DB8"
+  }
 ]
